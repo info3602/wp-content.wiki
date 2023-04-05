@@ -25,6 +25,7 @@ This website will be a noteworthy way to communicate with supporters, promote an
 
 ## Project Team Description 
 
+### Trello Board Link: https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
 
 ### Anwyko Trim:
 * Set Up Domain/Hosting
@@ -118,9 +119,6 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 ### Theme:  We did not use a pre-made theme. We built one from scratch and used Hotelier CSS template.
 
 ### URL Link:  https://charitable.accesstt.com/  
-
-### Trello Board Link: https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
-
 
 ### Rationale 
 
