@@ -22,7 +22,7 @@ As a non-profit organization, we rely on the support of the community to carry o
 
 
 This website will be a noteworthy way to communicate with supporters, promote and recruit volunteers, highlight impact accomplishments, and let supporters know what's going on through various blogs such as volunteer opportunities, news and impact stories. We welcome anyone who is interested in helping us make a difference. Whether you are an individual, a business, or an organization, there are many ways you can get involved with our non-profit charity organization for refugees. Contact us today to learn more about how you can help us make a positive impact on the lives of refugees.
-<br><br><br><br>
+<br><br><br>
 ## Project Team Description 
 
 ### Anwyko Trim:
@@ -64,7 +64,7 @@ This website will be a noteworthy way to communicate with supporters, promote an
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 ## Website Goals
 
@@ -74,7 +74,7 @@ The purpose of this non-profit charity website is to provide support and assista
 
 The aim is to raise awareness as well as to aid the relief efforts on the ground via facilitating donations. The site will have a landing page as well as the following interior pages: Donate, Blog (Child pages: Stories, Press Releases, Volunteer Opportunities), About Us (Child pages: Our Mission Child Pages: Our Team, Our Values). Within these pages, we plan to make use of Image Galleries, Infographics and Blog Posts to provide content to users. Lastly, a donation form as well as a newsletter subscription form will be utilized.
 
-<br><br><br><br>
+<br><br><br>
 
 ## Content Structure 
 
@@ -106,12 +106,12 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 </div></b><!--EndFragment-->
 </body>
 </html>
-<br><br>
+
 ### Page Templates (Wireframes)
 
  ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Blog_Archive.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Impact_Stories.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_News.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Volunteer_Opportunities.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Donation.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Landing_Home.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Mission.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Team.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Values.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/New_Header_Footer.png)
 
-<br><br><br><br>
+<br><br><br>
 
 ## Website Design
 
@@ -124,7 +124,7 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 
 For our proposed non-profit charity organization website, Charitable, we made sure to keep the design layout simple and easy to follow. We made sure that all pages and posts are uniform. The call to action feature was highlighted as the main purpose for this website is to encourage people to support this cause. The theme of the website was appropriate for what we want to accomplish along with the associated fonts and color. The pictures and infographics used assisted in bringing awareness to what our website is all about and the seriousness of the need for support. We made sure that the custom post types were displayed in the home page to emphasize the cause on the website..
 
-<br><br><br><br>
+<br><br><br>
 
 ## Functionality
 
