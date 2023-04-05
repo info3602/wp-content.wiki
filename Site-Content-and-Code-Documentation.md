@@ -86,7 +86,7 @@ The aim is to raise awareness as well as to aid the relief efforts on the ground
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8f46d054-7fff-6956-b5ef-8b8c4fc66504"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><br /></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Content Type | Page/Post | Content Type Description
+Posts | Type | Content Type Description
 -- | -- | --
 Home | Page | This is the first page users would see once they go on the website. This page consists of: Call to action prompts as well as Donate, Infographics and Blog posts.
 Donate | Page | This is the page that the user is directed to once they click on the call-to-action Donate button. The user is required to enter information to process donation. Statistics of targeted contributions and what is raised thus far is also displayed on this page.
