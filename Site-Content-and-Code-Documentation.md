@@ -12,7 +12,7 @@ Charitable provides a wide range of services to refugees, including:
 * **Education:** We offer educational programs to help refugees learn new skills and develop their potential.
 * **Legal Assistance:** We help refugees navigate the complex legal system to obtain asylum and other legal protections.
 * **Healthcare:** We provide healthcare services to refugees who may not have access to medical care.
-*** Mental Health Support:** We offer mental health support to help refugees deal with trauma and other emotional challenges.
+* **Mental Health Support:** We offer mental health support to help refugees deal with trauma and other emotional challenges.
 
 
 As a non-profit organization, we rely on the support of the community to carry out our mission. On the website there are many ways you can help us make a difference, including:
