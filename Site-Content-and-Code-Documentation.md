@@ -1,0 +1,166 @@
+## Project Overview
+
+
+Recently, South-eastern Turkey, close to the Syrian Arab Republic's border, was hit by a series of devastating earthquakes. Thousands of people died on both sides of the border due to this and hundreds of aftershocks, which also significantly damaged or destroyed essential infrastructure, including healthcare organizations. Due to this thousands of people were displaced and are seeking refuge, social services and healthcare.
+
+
+Our proposed non-profit charity organization website, Charitable, can aid in effectively communicating key details concerning this cause in a concise and efficient manner. It would be ideal in reaching individuals or organizations willing to extend their resources, resulting in increased donations, awareness, and support. Charitable is made up of a team of dedicated volunteers who are passionate about helping refugees. Persons from all walks of life offer a variety of skills and experiences that would be vital in aiding refugees with different needs. Our desire to make a difference and our belief in the power of unity is what drives us.
+
+
+Charitable provides a wide range of services to refugees, including:
+* **Basic Needs:** We provide refugees with basic necessities such as food, shelter, and clothing.
+* **Education:** We offer educational programs to help refugees learn new skills and develop their potential.
+* **Legal Assistance:** We help refugees navigate the complex legal system to obtain asylum and other legal protections.
+* **Healthcare:** We provide healthcare services to refugees who may not have access to medical care.
+*** Mental Health Support:** We offer mental health support to help refugees deal with trauma and other emotional challenges.
+
+
+As a non-profit organization, we rely on the support of the community to carry out our mission. On the website there are many ways you can help us make a difference, including:
+* **Making a donation:** Your contributions help us provide vital services to refugees.
+* **Volunteering your time:** We are always in need of volunteers to assist with various programs and activities.
+* **Spreading the word:** Help us raise awareness about our organization and the work we do by sharing our mission with others.
+
+
+This website will be a noteworthy way to communicate with supporters, promote and recruit volunteers, highlight impact accomplishments, and let supporters know what's going on through various blogs such as volunteer opportunities, news and impact stories. We welcome anyone who is interested in helping us make a difference. Whether you are an individual, a business, or an organization, there are many ways you can get involved with our non-profit charity organization for refugees. Contact us today to learn more about how you can help us make a positive impact on the lives of refugees.
+
+## Project Team Description 
+
+
+### Anwyko Trim:
+* Set Up Domain/Hosting
+* Set Up Git Repository
+* Set Up Trello Board
+* Custom Queries 
+* Content Creation
+* Additional Custom Posy Types
+* Wireframe Design
+* Single Templates
+* Landing, Donate, About, Login and Sign-Up Pages
+* Membership
+* Resolve All Links
+* Style Uniformity
+* Menus
+* Photography
+* Comments
+
+### Trey Murray
+* Custom Post Types
+* Custom Queries
+* Content Creation
+* Single Templates
+* Collection Templates
+* Breadcrumbs
+* Search Feature
+* Login/Sign Up Pages
+
+### Rianna James
+* Content Creation
+* Single Templates
+* Login/Sign Up Pages
+* Photography
+* Spell Checking
+* Github Wiki
+
+
+
+
+
+
+
+## Website Goals
+
+
+The purpose of this non-profit charity website is to provide support and assistance to refugees who had no choice but to leave what was left of their homes due to the devastating earthquake that has recently afflicted the regions of Turkey and Syria. We believe that every human being deserves a safe and secure place of refuge and we are committed to working towards a world where refugees can live in peace and dignity.
+
+
+The aim is to raise awareness as well as to aid the relief efforts on the ground via facilitating donations. The site will have a landing page as well as the following interior pages: Donate, Blog (Child pages: Stories, Press Releases, Volunteer Opportunities), About Us (Child pages: Our Mission Child Pages: Our Team, Our Values). Within these pages, we plan to make use of Image Galleries, Infographics and Blog Posts to provide content to users. Lastly, a donation form as well as a newsletter subscription form will be utilized.
+
+## Content Structure 
+
+
+### Site Map
+![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Site%20Map.png)
+
+### Content Type
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8f46d054-7fff-6956-b5ef-8b8c4fc66504"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><br /></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Content Type | Page/Post | Content Type Description
+-- | -- | --
+Home | Page | This is the first page users would see once they go on the website. This page consists of: Call to action prompts as well as Donate, Infographics and Blog posts.
+Donate | Page | This is the page that the user is directed to once they click on the call-to-action Donate button. The user is required to enter information to process donation. Statistics of targeted contributions and what is raised thus far is also displayed on this page.
+Blog | Page | This page displays all the blogs created from the custom post types News, Impact stories and Volunteer Opportunities.
+News | Post | This displays a single news custom post type details with a video. Users can also leave a comment and view other related Impact stories.
+Impact Stories | Post | This displays a single impact story custom post type details with a picture. Users can leave a comment in the comment section view related Volunteer Opportunities.
+Volunteer Opportunities | Post | This displays a single volunteer opportunity custom post type details. Volunteer Opportunity information is displayed. Users can post a comment and follow steps on how to get involved. Other related news can be viewed.
+About Us | Page | This page is the parent page for Our Mission
+Our Mission | Page | This page is the parent page for Our Team and Our Values pages. It gives a brief description on the mission for Charitable with pictures and a call to action option. It also displays recent activities.
+Our Team | Page | This page is the child page of Our Mission Page. It displays the team of co-founders of Charitable. It also displays a contact section for any queries a user may have.
+Our Values | Page | This page is the child page of Our Mission Page. It displays the values that Charitable holds to.
+Login | Page | Login page that requires user’s username and password
+Sign Up | Page | Sign up page requires user to create a username and password to login.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+### Page Templates (Wireframes)
+
+ ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Blog_Archive.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Impact_Stories.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_News.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Volunteer_Opportunities.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Donation.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Landing_Home.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Mission.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Team.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Values.png) ![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/New_Header_Footer.png)
+
+
+
+## Website Design
+
+
+### Theme:  We did not use any themes. We built one from scratch and used Hotelier CSS
+
+### URL Link:  https://charitable.accesstt.com/  
+
+### Trello Board Link: https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
+
+
+### Rationale 
+
+For our proposed non-profit charity organization website, Charitable, we made sure to keep the design layout simple and easy to follow. We made sure that all pages and posts are uniform. The call to action feature was highlighted as the main purpose for this website is to encourage people to support this cause. The theme of the website was appropriate for what we want to accomplish along with the associated fonts and color. The pictures and infographics used assisted in bringing awareness to what our website is all about and the seriousness of the need for support. We made sure that the custom post types were displayed in the home page to emphasize the cause on the website..
+
+
+## Functionality
+
+### Queries:
+1) Homepage: query news, in DESC order by post date, filtered by reading time >= 2 mins, display 3 items
+2) Homepage: query stories, in ASC order by reading length, filtered by publish date >= 3/19/23, display 3 items
+3) Homepage: query opportunies - in ASC order by location, filtered by publish date >= 3/25/23 and reading length >= 1 minute, display 3 items
+4) Blog Page (All Posts Tab): query news, opportunities, stories; 6 per page, in DESC order by date
+5) Donation Page: query all donation posts to calculate and display total amount donated
+6) Mission Page: - query news, opportunities, stories; filtered by reading time >=3, in DESC order by date
+
+
+### User Roles:
+* Administrator
+* Accountant
+* Author
+* Editor
+* Subscriber
+
+### Search:
+The search function was implemented so that users can easily locate content on the website.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
