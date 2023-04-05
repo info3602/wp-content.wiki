@@ -128,20 +128,20 @@ For our proposed non-profit charity organization website, Charitable, we made su
 ## Functionality
 
 ### Queries:
-1) Homepage: query news, in DESC order by post date, filtered by reading time >= 2 mins, display 3 items
-2) Homepage: query stories, in ASC order by reading length, filtered by publish date >= 3/19/23, display 3 items
-3) Homepage: query opportunies - in ASC order by location, filtered by publish date >= 3/25/23 and reading length >= 1 minute, display 3 items
-4) Blog Page (All Posts Tab): query news, opportunities, stories; 6 per page, in DESC order by date
-5) Donation Page: query all donation posts to calculate and display total amount donated
-6) Mission Page: - query news, opportunities, stories; filtered by reading time >=3, in DESC order by date
+1) **Homepage:** query news, in DESC order by post date, filtered by reading time >= 2 mins, display 3 items
+2) **Homepage:** query stories, in ASC order by reading length, filtered by publish date >= 3/19/23, display 3 items
+3) **Homepage:** query opportunies - in ASC order by location, filtered by publish date >= 3/25/23 and reading length >= 1 minute, display 3 items
+4) **Blog Page:** (All Posts Tab): query news, opportunities, stories; 6 per page, in DESC order by date
+5) **Donation Page:** query all donation posts to calculate and display total amount donated
+6) **Mission Page:** - query news, opportunities, stories; filtered by reading time >=3, in DESC order by date
 
 
 ### User Roles:
-* Administrator
-* Accountant
-* Author
-* Editor
-* Subscriber
+* **Administrator** - An administrator has total control over the website and may make any changes they desire. They have full permissions to publish edit and delete blog posts, webpages, themes, plugin and code. Administrators are also in charge of updating the permissions and roles of other users.
+* **Accountant** - Keeping track of all financial transactions. 
+* **Author** - Authors are allowed to sign in and actually create and publish content live up onto the Web site for the whole world to see. However, an Author can only make changes to a post if they are the ones that created it in the first place. An Author cannot change someone else's content.
+* **Editor** - An Editor can not only create their own content, but they also have permission to edit and delete other people's posts and pages.
+* **Subscriber** - A subscriber basically cannot do anything except manage their own profile info (first name and last name)
 
 ### Search:
 The search function was implemented so that users can easily locate content on the website.
