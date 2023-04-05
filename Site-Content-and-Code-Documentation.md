@@ -22,7 +22,7 @@ As a non-profit organization, we rely on the support of the community to carry o
 
 
 This website will be a noteworthy way to communicate with supporters, promote and recruit volunteers, highlight impact accomplishments, and let supporters know what's going on through various blogs such as volunteer opportunities, news and impact stories. We welcome anyone who is interested in helping us make a difference. Whether you are an individual, a business, or an organization, there are many ways you can get involved with our non-profit charity organization for refugees. Contact us today to learn more about how you can help us make a positive impact on the lives of refugees.
-`<br><br>`
+<br><br>
 ## Project Team Description 
 
 ### Anwyko Trim:
