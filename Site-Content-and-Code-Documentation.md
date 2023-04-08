@@ -22,8 +22,11 @@ As a non-profit organization, we rely on the support of the community to carry o
 
 
 This website will be a noteworthy way to communicate with supporters, promote and recruit volunteers, highlight impact accomplishments, and let supporters know what's going on through various blogs such as volunteer opportunities, news and impact stories. We welcome anyone who is interested in helping us make a difference. Whether you are an individual, a business, or an organization, there are many ways you can get involved with our non-profit charity organization for refugees. Contact us today to learn more about how you can help us make a positive impact on the lives of refugees.
+
+
 <br><br><br>
 ## Project Team Description 
+The three members of the group are:
 
 ### Anwyko Trim:
 * Set Up Domain/Hosting
@@ -42,7 +45,7 @@ This website will be a noteworthy way to communicate with supporters, promote an
 * Photography
 * Comments
 
-### Trey Murray
+### Trey Murray:
 * Custom Post Types
 * Custom Queries
 * Content Creation
@@ -52,7 +55,7 @@ This website will be a noteworthy way to communicate with supporters, promote an
 * Search Feature
 * Login/Sign Up Pages
 
-### Rianna James
+### Rianna James:
 * Content Creation
 * Single Templates
 * Login/Sign Up Pages
@@ -60,15 +63,12 @@ This website will be a noteworthy way to communicate with supporters, promote an
 * Spell Checking
 * Github Wiki
 
-### Trello Board Link: https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
-
-
+### Trello Board Link: 
+https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
 
 <br><br><br>
 
 ## Website Goals
-
-
 The purpose of this non-profit charity website is to provide support and assistance to refugees who had no choice but to leave what was left of their homes due to the devastating earthquake that has recently afflicted the regions of Turkey and Syria. We believe that every human being deserves a safe and secure place of refuge and we are committed to working towards a world where refugees can live in peace and dignity.
 
 
@@ -106,8 +106,10 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 </div></b><!--EndFragment-->
 </body>
 </html>
+<br>
 
 ### Page Templates (Wireframes)
+<br>
 <img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Blog_Archive.png"  width="20%" height="30%">
 <img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Impact_Stories.png"  width="20%" height="40%">
 <img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_News.png"  width="20%" height="40%">
@@ -125,9 +127,10 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 ## Website Design
 
 
-### Theme:  We did not use a pre-made theme. We built one from scratch and used Hotelier CSS template.
+### Theme  
+We did not use a pre-made theme. We built one from scratch and used Hotelier CSS template.
 
-### URL Link:  https://charitable.accesstt.com/  
+### Charitable URL Link:  https://charitable.accesstt.com/  
 
 ### Rationale 
 
