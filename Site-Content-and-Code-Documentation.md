@@ -108,17 +108,17 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 </html>
 
 ### Page Templates (Wireframes)
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Blog_Archive.png"  width="20%" height="30%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Impact_Stories.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_News.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Volunteer_Opportunities.png"  width="30%" height="60%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Donation.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Landing_Home.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Mission.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Team.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Values.png"  width="20%" height="40%">
+<img src="https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/New_Header_Footer.png"  width="20%" height="40%">
 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Blog_Archive.png)
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Impact_Stories.png)
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_News.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/CPT_Volunteer_Opportunities.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Donation.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Landing_Home.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Mission.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Team.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Our_Values.png) 
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/New_Header_Footer.png)
 
 <br><br><br>
 
