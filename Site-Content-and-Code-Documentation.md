@@ -158,7 +158,7 @@ For our proposed non-profit charity organization website, Charitable, we made su
 
 
 ### Search:
-The search function was implemented on every page so that users can easily locate content on the website.
+The search function was implemented so that users can easily locate content on the website.
 
 
 
