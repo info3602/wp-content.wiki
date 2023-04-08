@@ -130,7 +130,8 @@ Sign Up | Page | Sign up page requires user to create a username and password to
 ### Theme  
 We did not use a pre-made theme. We built one from scratch and used Hotelier CSS template.
 
-### Charitable URL Link:  https://charitable.accesstt.com/  
+### Charitable URL Link
+https://charitable.accesstt.com/  
 
 ### Rationale 
 
