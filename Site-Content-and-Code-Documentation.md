@@ -26,7 +26,7 @@ This website will be a noteworthy way to communicate with supporters, promote an
 
 <br><br><br>
 ## Project Team Description 
-The three members of the group are:
+The three members of the group and their respective contributions are:
 
 ### Anwyko Trim:
 * Set Up Domain/Hosting
@@ -38,7 +38,7 @@ The three members of the group are:
 * Contributed to Wireframe Design
 * Worked on single post templates (News, Volunteering Opportunities, Impact Stories)
 * Created Landing, Donate, Our Mission, Our Team and Our Values pages
-* Contributed to Login, sign-Up pages
+* Contributed to Login, Sign-up pages
 * Set up Membership functionality
 * Created menus, header and footer templates
 * Contributed to Photography
