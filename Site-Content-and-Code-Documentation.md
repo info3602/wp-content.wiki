@@ -58,11 +58,12 @@ The three members of the group are:
 
 ### Rianna James:
 * Content Creation
-* Contributed to Single Templates
-* Contributed to Login/Sign Up Pages
+* Worked on Single Templates
+* Contributed to Login/Sign-Up Pages
 * Contributed to Photography
 * Spell Checking
 * Github Wiki
+* Video Presentation slides (Part 1)
 
 ### Trello Board Link: 
 https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
