@@ -136,7 +136,7 @@ https://charitable.accesstt.com/
 
 ### Rationale 
 
-For our proposed non-profit charity organization website, Charitable, we made sure to keep the design layout simple and easy to follow. We made sure that all pages and posts are uniform. The call to action feature was highlighted as the main purpose for this website is to encourage people to support this cause. The theme of the website was appropriate for what we want to accomplish along with the associated fonts and color. The pictures and infographics used assisted in bringing awareness to what our website is all about and the seriousness of the need for support. We made sure that the custom post types were displayed in the home page to emphasize the cause on the website..
+For our proposed non-profit charity organization website, Charitable, we made sure to keep the design layout simple and easy to follow. We made sure that all pages and posts are uniform. The call to action feature was highlighted as the main purpose for this website is to encourage people to support this cause. The theme of the website was appropriate for what we want to accomplish along with the associated fonts and color. The pictures and infographics used assisted in bringing awareness to what our website is all about and the seriousness of the need for support. We made sure that the custom post types were displayed in the home page to emphasize the cause on the website.
 
 <br><br><br>
 
