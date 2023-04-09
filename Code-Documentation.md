@@ -81,7 +81,7 @@ The aim is to raise awareness as well as to aid the relief efforts on the ground
 
 
 ### Site Map
-![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/Site%20Map.png)
+![](https://github.com/info3602/wp-content/blob/master/themes/charitable-theme/wiki_images/New_Site_Map.png)
 
 ### Content Type
 
