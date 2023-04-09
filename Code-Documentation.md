@@ -46,10 +46,10 @@ The three members of the group and their respective contributions are:
 
 ### Trey Murray:
 * Custom Post Types (News, Impact Stories, Volunteering Opportunities)
-* Custom Queries (Blog - All Posts)
+* Custom Queries (Blog - All Posts Tab)
 * Content Creation
 * Contributed to single post templates (News)
-* Archive Templates (All Posts, News, Impact Stories, Volunteering Opportunities
+* Archive Templates (All Posts, News, Impact Stories, Volunteering Opportunities)
 * Created Breadcrumbs
 * Developed Search Feature
 * Worked on Login/Sign Up Pages
