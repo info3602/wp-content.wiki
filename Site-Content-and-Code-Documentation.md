@@ -40,8 +40,6 @@ The three members of the group are:
 * Created Landing, Donate, Our Mission, Our Team and Our Values pages
 * Contributed to Login, sign-Up pages
 * Set up Membership functionality
-* Resolved hyperlinks
-* Ensured style Uniformity
 * Created menus, header and footer templates
 * Contributed to Photography
 * Worked on Comments
