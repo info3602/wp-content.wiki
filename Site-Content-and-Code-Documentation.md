@@ -36,7 +36,7 @@ The three members of the group are:
 * Content Creation
 * Custom Post Types (Donations and Messages)
 * Contributed to Wireframe Design
-* Worked on single Templates (News, Volunteering Opportunities, Impact Story)
+* Worked on single post templates (News, Volunteering Opportunities, Impact Stories)
 * Created Landing, Donate, Our Mission, Our Team and Our Values pages
 * Contributed to Login, sign-Up pages
 * Set up Membership functionality
@@ -50,20 +50,21 @@ The three members of the group are:
 * Custom Post Types (News, Impact Stories, Volunteering Opportunities)
 * Custom Queries (Blog - All Posts)
 * Content Creation
-* Contributed to single Templates (News)
+* Contributed to single post templates (News)
 * Archive Templates (All Posts, News, Impact Stories, Volunteering Opportunities
 * Created Breadcrumbs
 * Developed Search Feature
 * Worked on Login/Sign Up Pages
 
 ### Rianna James:
-* Content Creation
-* Worked on Single Templates
+* Content creation
+* Created wireframes
+* Worked on single post templates
 * Contributed to Login/Sign-Up Pages
-* Contributed to Photography
-* Spell Checking
+* Contributed to photography
+* Spell checking
 * Github Wiki
-* Video Presentation slides (Part 1)
+* Video presentation slides (Part 1)
 
 ### Trello Board Link: 
 https://trello.com/invite/b/BoNMQuR3/ATTI2c181f3fdbbf78fbca96eabf30bf6d5a80A926E8/info3602-project
