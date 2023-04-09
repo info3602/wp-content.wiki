@@ -36,7 +36,7 @@ The three members of the group and their respective contributions are:
 * Content Creation
 * Custom Post Types (Donations and Messages)
 * Contributed to Wireframe Design
-* Worked on single post templates (News, Volunteering Opportunities, Impact Stories)
+* Created single post templates (News, Volunteering Opportunities, Impact Stories)
 * Created Landing, Donate, Our Mission, Our Team and Our Values pages
 * Contributed to Login, Sign-up pages
 * Set up Membership functionality
