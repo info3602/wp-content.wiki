@@ -32,34 +32,35 @@ The three members of the group are:
 * Set Up Domain/Hosting
 * Set Up Git Repository
 * Set Up Trello Board
-* Custom Queries 
+* Custom Queries (Homepage, Donate and Our Mission)
 * Content Creation
-* Additional Custom Posy Types
-* Wireframe Design
-* Single Templates
-* Landing, Donate, About, Login and Sign-Up Pages
-* Membership
-* Resolve All Links
-* Style Uniformity
-* Menus
-* Photography
-* Comments
+* Custom Post Types (Donations and Messages)
+* Contributed to Wireframe Design
+* Worked on single Templates (News, Volunteering Opportunities, Impact Story)
+* Created Landing, Donate, Our Mission, Our Team and Our Values pages
+* Contributed to Login, sign-Up pages
+* Set up Membership functionality
+* Resolved hyperlinks
+* Ensured style Uniformity
+* Created menus, header and footer templates
+* Contributed to Photography
+* Worked on Comments
 
 ### Trey Murray:
-* Custom Post Types
-* Custom Queries
+* Custom Post Types (News, Impact Stories, Volunteering Opportunities)
+* Custom Queries (Blog - All Posts)
 * Content Creation
-* Single Templates
-* Collection Templates
-* Breadcrumbs
-* Search Feature
-* Login/Sign Up Pages
+* Contributed to single Templates (News)
+* Archive Templates (All Posts, News, Impact Stories, Volunteering Opportunities
+* Created Breadcrumbs
+* Developed Search Feature
+* Worked on Login/Sign Up Pages
 
 ### Rianna James:
 * Content Creation
-* Single Templates
-* Login/Sign Up Pages
-* Photography
+* Contributed to Single Templates
+* Contributed to Login/Sign Up Pages
+* Contributed to Photography
 * Spell Checking
 * Github Wiki
 
