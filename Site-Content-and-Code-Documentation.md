@@ -142,18 +142,18 @@ For our proposed non-profit charity organization website, Charitable, we made su
 ## Functionality
 
 ### Queries:
-1) **Homepage:** Query news, in DESCENDING order by post date, filtered by reading time and is more than and equal to 2 mins, display 3 items
-2) **Homepage:** Query stories, in ASCENDING order by reading length, filtered by publish date and is more than and equal to 3/19/23, display 3 items
-3) **Homepage:** Query opportunies - in ASCENDING order by location, filtered by publish date and is more than and equal to 3/25/23 and reading length is more than and equal to 1 minute, display 3 items
-4) **Blog Page:** (All Posts Tab): Query news, opportunities, stories; 6 per page, in DESCENDING order by date
-5) **Donation Page:** Query all donation posts to calculate and display total amount donated
-6) **Mission Page:** - Query news, opportunities, stories; filtered by reading time and is more than and equal to 3, in DESCENDING order by date
+1) **Landing Page 1:** Queries news, in descending order by post date, filtering by reading times that are greater than or equal to 2 minutes (display 3 items).
+2) **Landing Page 2:** Queries impact stories, in ascending order by reading time, filtering by publish dates that are greater than or equal to 3/19/23 (displays 3 items)
+3) **Landing Page 3:** Queries volunteering opportunities in ascending order by location, filtering by both publish dates that are greater than or equal to 3/25/23 and reading lengths that are greater than or equal to 1 minute (displays 3 items).
+4) **Blog Page:** (All Posts Tab): Queries news, opportunities, stories; 6 per page, in descending order by date.
+5) **Donation Page:** Queries all donation posts in order to calculate and display total amount donated.
+6) **Mission Page:** Queries news, opportunities, stories; filtered by reading times that are greater than or equal to 3 minutes, in descending order by date.
 
 
 ### User Roles:
 * **Administrator** - An administrator has full control over all custom posts (in addition to default Administrator privileges).
 * **Accountant** - Has full control over Donation custom posts, only. 
-* **Author** - Has full control over own News, Volunteering Opportunities and Impact Story custom posts (in addition to default Author privileges)
+* **Author** - Has full control over own News, Volunteering Opportunities and Impact Story custom posts (in addition to default Author privileges).
 * **Editor** - Has full control over everyone's Messages, News, Volunteering Opportunities, Impact Story custom posts (in addition to default Editor privileges).
 
 
