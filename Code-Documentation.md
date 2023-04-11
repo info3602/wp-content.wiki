@@ -97,7 +97,7 @@ Blog | Page | This page displays all the blogs created from the custom post type
 News | Post | This displays a single news custom post type details with a video. Users can also leave a comment and view other related Impact stories.
 Impact Stories | Post | This displays a single impact story custom post type details with a picture. Users can leave a comment in the comment section view related Volunteer Opportunities.
 Volunteer Opportunities | Post | This displays a single volunteer opportunity custom post type details. Volunteer Opportunity information is displayed. Users can post a comment and follow steps on how to get involved. Other related news can be viewed.
-About Us | Page | This page is the parent page for Our Mission
+About Us | Page | This page is the container that holds Our Mission, Our Team and Our Value Pages.
 Our Mission | Page | This page is the parent page for Our Team and Our Values pages. It gives a brief description on the mission for Charitable with pictures and a call to action option. It also displays recent activities.
 Our Team | Page | This page is the child page of Our Mission Page. It displays the team of co-founders of Charitable. It also displays a contact section for any queries a user may have.
 Our Values | Page | This page is the child page of Our Mission Page. It displays the values that Charitable holds to.
