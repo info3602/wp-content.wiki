@@ -100,7 +100,7 @@ Volunteer Opportunities | Post | This displays a single volunteer opportunity cu
 About Us | Page | This is the container that holds Our Mission, Our Team and Our Value Pages.
 Our Mission | Page | This page is the parent page for Our Team and Our Values pages. It gives a brief description on the mission for Charitable with pictures and a call-to-action option. It also displays recent activities.
 Our Team | Page | This page is the child page of Our Mission Page. It displays the team of co-founders of Charitable. It also displays a contact section for any queries a user may have.
-Our Values | Page | This page is the child page of Our Mission Page. It displays the values that Charitable holds to.
+Our Values | Page | This page is the child page of Our Mission Page. It displays the values that Charitable adheres to.
 Login | Page | Login page that requires user’s username and password.
 Sign Up | Page | Sign up page requires user to create a username and password to login.
 
